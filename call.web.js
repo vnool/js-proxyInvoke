@@ -1,3 +1,3 @@
-const mainPlus = require('/Users/ding/project/livevoice/electronstart/src/call.web.js')
+const mainPlus = require('..../src/call.web.js')
 
 mainPlus.newMain(MAIN);
