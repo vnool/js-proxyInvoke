@@ -1,4 +1,4 @@
-const ObjectProxy = require('../utils/ObjectProxy.js');
+const ObjectProxy = require('./ObjectProxy.js');
 //请从document的js中，调用本代码  。（非preload中）
 
 function proxy(MAIN) {
